@@ -102,15 +102,15 @@ work:
       unbalanced OT (COLT 2026), geometry-aware OT estimators (NeurIPS 2026),
       and a unified dual method for matching problems (ICLR 2027).
   - position: 'Project: Optimal Transport-based Statistics Python Library'
-    company_name: Open-source contribution to POT
+    company_name: Co-author and developer, POT
     company_url: 'https://pythonot.github.io/'
     date_start: '2025-01-01'
     date_end: ''
     summary: |
-      Developing a high-performance **OT-statistics** module for the Python
-      Optimal Transport library. Focus on scalable implementation, uncertainty
-      quantification, and high-performance computation using **PyTorch** for GPU
-      and **C++** for CPU.
+      Co-author and developer of the Python Optimal Transport library. Developing a
+      high-performance **OT-statistics** module, with a focus on scalable
+      implementation, uncertainty quantification, and high-performance computation
+      using **PyTorch** for GPU and **C++** for CPU.
 
 awards:
   - title: 'ICML Gold Reviewer Award'

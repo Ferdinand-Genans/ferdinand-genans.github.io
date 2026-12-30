@@ -88,7 +88,7 @@ preprints:
       A Richardson-extrapolation-based SGD scheme for learning with missing data, which
       paradoxically increases missingness during training to reduce the bias of the
       final estimator.
-    venue: "Preprint — under review."
+    venue: "Preprint"
     year: 2026
     paper: "/research/RichardsonMissingVals_Preprint.pdf"
     code: ""

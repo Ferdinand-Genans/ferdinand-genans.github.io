@@ -9,7 +9,7 @@
 %	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 %	copies of the Software, and to permit persons to whom the Software is
 %	furnished to do so, subject to the following conditions:
-%	
+%
 %	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 %	IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 %	FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
@@ -17,7 +17,7 @@
 %	LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 %	OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 %	THE SOFTWARE.
-%	
+%
 %
 %-----------------------------------------------------------------------------------------------------------------------------------------------%
 
@@ -30,8 +30,9 @@
 %----------------------------------------------------------------------------------------
 %	PACKAGES
 %----------------------------------------------------------------------------------------
+
 \usepackage{url}
-\usepackage{parskip} 	
+\usepackage{parskip}
 
 \RequirePackage{color}
 \RequirePackage{graphicx}
@@ -41,34 +42,42 @@
 \usepackage{tabularx}
 \usepackage{enumitem}
 
-\newcolumntype{C}{>{\centering\arraybackslash}X} 
+\newcolumntype{C}{>{\centering\arraybackslash}X}
 
 \usepackage{supertabular}
 \usepackage{tabularx}
 \newlength{\fullcollw}
 \setlength{\fullcollw}{0.47\textwidth}
 
-\usepackage{titlesec}				
+\usepackage{titlesec}
 \usepackage{multicol}
 \usepackage{multirow}
 
 \titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{10pt}{10pt}
 
-\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+\usepackage[style=authoryear,sorting=ynt,maxbibnames=2]{biblatex}
 
-\usepackage[unicode, draft=false]{hyperref}
+\usepackage[unicode,draft=false]{hyperref}
 \definecolor{linkcolour}{rgb}{0,0.2,0.6}
-\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\hypersetup{
+    colorlinks,
+    breaklinks,
+    urlcolor=linkcolour,
+    linkcolor=linkcolour
+}
 \setlength\bibitemsep{1em}
 
 \usepackage{fontawesome5}
 
-% job listing environments
+%----------------------------------------------------------------------------------------
+%	JOB LISTING ENVIRONMENTS
+%----------------------------------------------------------------------------------------
+
 \newenvironment{jobshort}[2]
     {
     \begin{tabularx}{\linewidth}{@{}l X r@{}}
-    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    \textbf{#1} & \hfill & #2 \\[3.75pt]
     \end{tabularx}
     }
     {
@@ -77,19 +86,20 @@
 \newenvironment{joblong}[2]
     {
     \begin{tabularx}{\linewidth}{@{}l X r@{}}
-    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    {\large\textbf{#1}} & \hfill & #2 \\[3.75pt]
     \end{tabularx}
     \begin{minipage}[t]{\linewidth}
-    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt,label=--]
+    \begin{itemize}[nosep,after=\strut,leftmargin=1em,itemsep=3pt,label=--]
     }
     {
     \end{itemize}
-    \end{minipage}    
+    \end{minipage}
     }
 
 %----------------------------------------------------------------------------------------
 %	BEGIN DOCUMENT
 %----------------------------------------------------------------------------------------
+
 \begin{document}
 
 \pagestyle{empty}
@@ -100,67 +110,143 @@
 
 \begin{tabularx}{\linewidth}{@{} C @{}}
     \Huge{Ferdinand Genans} \\[7.5pt]
-    \href{https://ferdinand-genans.github.io/}{\raisebox{-0.05\height}\faGlobe \ ferdinand-genans.github.io} \ $|$ \
-    \href{mailto:genans.ferdinand@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ genans.ferdinand@gmail.com} \ $|$ \
-    \href{tel:+33647131425}{\raisebox{-0.05\height}\faMobile \ +33 6 47 13 14 25}
-    %\ $|$ \ 
-    % {\color{cyan}\raisebox{-0.05\height}{\faMapMarker}} \ Paris, France \\
+
+    \href{https://ferdinand-genans.github.io/}
+    {\raisebox{-0.05\height}\faGlobe\ ferdinand-genans.github.io}
+    \ $|$ \
+    \href{mailto:genans.ferdinand@gmail.com}
+    {\raisebox{-0.05\height}\faEnvelope\ genans.ferdinand@gmail.com}
+    \ $|$ \
+    \href{tel:+33647131425}
+    {\raisebox{-0.05\height}\faMobile\ +33 6 47 13 14 25}
+    \\[3pt]
+
+    \raisebox{-0.05\height}\faMapMarker\ Paris, France
+    \ $|$ \
+    Available from January 2027
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
-% EXPERIENCE SECTIONS
+%	SUMMARY
 %----------------------------------------------------------------------------------------
 
-\section{Summary}
-PhD in Statistics. Expertise in \textbf{statistical modeling}, \textbf{machine learning}, and \textbf{large-scale evaluation under uncertainty}. Former Student Researcher at \textbf{Google Research}, with experience developing analytics pipelines and applying statistical methods to improve large-scale systems.
+\section{Education}
+
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+
+    Sep 2023 -- Dec 2026
+     & PhD in \textbf{Mathematics and Statistics},
+    Sorbonne University
+    \hfill Paris, France                                                                                   \\
+     & Research focus: \textbf{machine learning, stochastic optimization,
+                           statistical estimation, optimal transport and large-scale numerical algorithms} \\
+     & Thesis: \textit{Statistics and Algorithms for Optimal Transport and Its Generalizations}            \\
+
+     & Advisors: A. Godichon-Baggioni, F.-X. Vialard,
+    O. Wintenberger                                                                                        \\[3pt]
+
+    Sep 2021 -- Jun 2023
+     & M.Sc. in \textbf{Applied Mathematics},
+    Sorbonne University
+    \hfill Paris, France                                                                                   \\
+
+     & Ranked first in cohort                                                                              \\[3pt]
+
+    Sep 2021 -- Jun 2023
+     & M.Sc. in \textbf{Data Science},
+    Statistical Institute of Paris (ISUP)
+    \hfill Paris, France                                                                                   \\
+
+     & Ranked first in cohort                                                                              \\
+\end{tabularx}
+
 %----------------------------------------------------------------------------------------
 %	WORK EXPERIENCE
 %----------------------------------------------------------------------------------------
 
-\section{Industry Experience}
+\section{Work Experience}
+\begin{joblong}
+    {Research Intern, IBM Research, Dublin, Ireland}
+    {Jun 2026 -- Sep 2026}
 
-\begin{joblong}{Student Researcher, Google Research}{Sep 2025 -- Mar 2026}
-    \item Researched stochastic and robust optimization methods for large-scale vehicle routing under demand uncertainty.
-    \item Built an end-to-end Python analytics pipeline for large-scale experiments, model evaluation, and performance reporting.
-    \item Developed evaluation metrics to measure route consistency, ETA stability, and customer-to-vehicle allocation quality.
-    \item Designed algorithms that improved consistency by up to 50\% across routing, estimated arrival times, and customer allocation.
-\end{joblong}
 
-\begin{joblong}{Research Intern, IBM Research}{Jun 2026 -- Sep 2026}
-    \item Research on causal discovery for large-scale time series data.
     \item Redesigned a causal inference pipeline for multivariate time series around GPU execution, reducing memory usage by \textbf{5$\times$} and runtime by more than \textbf{10$\times$}.
     \item Conceived and implemented the causal inference method underlying a \textbf{patent application}.
+
+
+\end{joblong}
+
+\vspace{-1em}
+\begin{joblong}
+    {Student Researcher, Google Research, Paris, France}
+    {Sep 2025 -- Mar 2026}
+
+    \item Developed machine-learning and optimization methods for
+    \textbf{large-scale vehicle routing under demand uncertainty}, targeting
+    operational stability and robustness.
+
+    \item Designed stochastic and robust optimization algorithms improving route
+    consistency, estimated arrival times, and customer-to-vehicle assignments by
+    up to \textbf{50\%}.
+
+    \item Built a scalable Python experimentation pipeline for evaluating algorithms
+    across large collections of demand scenarios and operational metrics.
+
 \end{joblong}
 
 %----------------------------------------------------------------------------------------
-%	PROJECTS
+%	RESEARCH SOFTWARE
 %----------------------------------------------------------------------------------------
+\vspace{-2em}
+\section{Software}
 
-\section{Project}
+\begin{tabularx}{\linewidth}{@{}l r@{}}
+    \textbf{POT -- Python Optimal Transport Library}
+     & \hfill Jan 2025 -- present \\[3.75pt]
 
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-    \textbf{Optimal Transport-based Statistics Python Library} & \hfill Jan 2025 -- present                                                                                                                                                                                                                                                                                                                                                                                                            \\[3.75pt]
-    \multicolumn{2}{@{}X@{}}{Developing a high-performance OT-statistics module for the Python Optimal Transport library. The goal is to make statistical learning and model evaluation methods more accessible to machine learning researchers and data scientists, with a focus on \textbf{scalable implementation}, uncertainty quantification, and \textbf{high-performance} computation using \textbf{PyTorch} for GPU and \textbf{C++} for CPU. Work in progress.} \\
+    \multicolumn{2}{@{}X@{}}{
+        Co-author and contributor to an open-source scientific library with more than
+        \textbf{10 million downloads}, developing scalable methods for statistical
+        estimation, machine learning, and numerical optimization based on optimal transport.
+    }
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
-%	PUBLICATIONS
+%	SELECTED PUBLICATIONS
 %----------------------------------------------------------------------------------------
 
-\section{Publications}
+\section{Research}
 
-\begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=5pt,label=--]
-    \item \textbf{Stochastic Optimization in Semi-Discrete Optimal Transport: Convergence Analysis and Minimax Rate}. F. Genans, A. Godichon-Baggioni, F.-X. Vialard, O. Wintenberger. \textbf{NeurIPS 2025 Spotlight}. \href{https://arxiv.org/pdf/2510.25287}{arXiv}
+Five publications (3 NeurIPS, 1 COLT, 1 ICLR), with additional papers under review.
+Research spans \textbf{stochastic optimization, minimax statistical estimation,
+    optimization with biased gradients, and learning with missing data}.
 
-    \item \textbf{Decreasing Entropic Regularization Averaged Gradient for Semi-Discrete Optimal Transport}. F. Genans, A. Godichon-Baggioni, F.-X. Vialard, O. Wintenberger. \textbf{NeurIPS 2025}. \href{https://arxiv.org/abs/2510.27340}{arXiv}
+\textit{Selected articles}
+(\href{https://scholar.google.com/citations?user=A7rPrHwAAAAJ&hl=en}{full list on Google Scholar})
 
-    \item \textbf{Fast and Large-Scale Unbalanced Optimal Transport via its Semi-Dual and Adaptive Gradient Methods}. F. Genans. \textbf{COLT 2026}. \href{https://arxiv.org/pdf/2602.10697}{arXiv}
+\begin{itemize}[
+        nosep,
+        after=\strut,
+        leftmargin=1em,
+        itemsep=4pt,
+        label=--
+    ]
 
-    \item \textbf{Geometry-Aware Optimal Transport: Fast Intrinsic Dimension and Wasserstein Distance Estimation}. F. Genans, O. Wintenberger. \textit{NeurIPS 2026}. \href{https://arxiv.org/pdf/2602.04335}{arXiv}
+    \item \textbf{Stochastic Optimization in Semi-Discrete Optimal Transport:
+              Convergence Analysis and Minimax Rate}.
+          F. Genans, A. Godichon-Baggioni, F.-X. Vialard, O. Wintenberger.
+          \textbf{NeurIPS 2025 Spotlight}.
 
-    \item \textbf{A Unified Dual Method for Matching Problems}. G. Houry, F. Genans, J. Feydy, F.-X. Vialard. \textit{ICLR 2027}. \href{https://arxiv.org/pdf/2609.39339}{arXiv}
+    \item \textbf{Increasing Missingness to Reduce Bias:
+              Richardson-SGD with Missing Data}.
+          F. Genans, E. Scornet.
+          \textbf{Preprint}.
 
-    \item \textbf{Increasing Missingness to Reduce Bias: Richardson-SGD with Missing Data}. F. Genans, E. Scornet. \textit{Preprint}. \href{https://ferdinand-genans.github.io/research/RichardsonMissingVals_Preprint.pdf}{Link}.
+    \item \textbf{Fast and Large-Scale Unbalanced Optimal Transport via its
+              Semi-Dual and Adaptive Gradient Methods}.
+          F. Genans.
+          \textbf{COLT 2026, solo author}.
+
 \end{itemize}
 
 
@@ -168,33 +254,31 @@ PhD in Statistics. Expertise in \textbf{statistical modeling}, \textbf{machine l
 %	EDUCATION
 %----------------------------------------------------------------------------------------
 
-\section{Education}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-    Sep 2023 -- Dec 2026 & PhD in \textbf{Mathematics and Statistics}, Sorbonne University \hfill Paris, France       \\
-                         & Thesis title: Statistics and Algorithms for Optimal Transport and its Generalizations      \\
-                         & Advisors: A. Godichon-Baggioni, F.-X. Vialard, O. Wintenberger                             \\[3pt]
-
-    Sep 2021 -- Jun 2023 & M.Sc. in \textbf{Applied Mathematics}, Sorbonne University \hfill Paris, France            \\
-                         & Ranked first in cohort                                                                     \\[3pt]
-
-    Sep 2021 -- Jun 2023 & M.Sc. in \textbf{Data Science}, Statistical Institute of Paris (ISUP) \hfill Paris, France \\
-                         & Ranked first in cohort                                                                     \\
-\end{tabularx}
 
 %----------------------------------------------------------------------------------------
 %	SKILLS
 %----------------------------------------------------------------------------------------
 
-
-
+\vspace{-1.5em}
 \section{Skills}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-    Programming      & \normalsize{Python, PyTorch, scikit-learn, NumPy, Pandas, C++ (reading/modifying), Protocol Buffers}         \\
-    Machine Learning & \normalsize{Statistical Learning, Missing values, Multivariate statistics, Optimization , Optimal Transport} \\
-    Languages        & \normalsize{French (native), English (C1, TOEIC), Russian (B2)}                                              \\
-\end{tabularx}
 
-\vfill
-\center{\footnotesize Last updated: \today}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+
+    Programming
+     & \normalsize{
+           Python, PyTorch, scikit-learn, NumPy, Pandas, Git,
+           C++ (working knowledge), Protocol Buffers
+       }                                                                                                        \\[4pt]
+
+    Machine Learning
+     & \normalsize{
+           Statistical learning, optimization, time-series forecasting, causal inference, statistical modeling, model evaluation, GPU computing, generative modeling
+       } \\[4pt]
+
+    Languages
+     & \normalsize{
+           French (native), English (fluent)
+       }                                                                                                                         \\
+\end{tabularx}
 
 \end{document}
