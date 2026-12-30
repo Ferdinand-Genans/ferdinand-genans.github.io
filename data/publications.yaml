@@ -14,6 +14,18 @@
 # Missing fields are handled gracefully — only the buttons/sections with data appear.
 
 publications:
+  - title: "A Unified Dual Method for Matching Problems"
+    authors: "G. Houry, F. Genans, J. Feydy, F.-X. Vialard"
+    abstract: >
+      We unify a broad class of matching problems within a common framework based on
+      duality theory. We build an efficient solver for quadratic matching, including
+      Gromov–Wasserstein and its unbalanced formulation, with convergence guarantees
+      and large-scale experiments on graphs, point clouds, meshes and word embeddings.
+    venue: "ICLR 2027"
+    year: 2027
+    paper: "/research/UGW_Optimization_ICLR2027.pdf"
+    code: ""
+
   - title: "Geometry-Aware Optimal Transport: Fast Intrinsic Dimension and Wasserstein Distance Estimation"
     authors: "F. Genans, O. Wintenberger"
     abstract: >

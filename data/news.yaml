@@ -5,9 +5,15 @@
 #   title: short text (required)
 #   url:   optional link
 items:
+  - date: 2026-12-18
+    title: "I defended my PhD thesis, **Statistics and Algorithms for Optimal Transport and its Generalizations**. The slides are available here (they are animated: open them in, e.g., Firefox to see the animations)."
+    url: "/research/PhD_Defense_Slides.pdf"
+  - date: 2026-12-17
+    title: "Paper **A Unified Dual Method for Matching Problems** accepted at **ICLR 2027**."
+    url: "/research/UGW_Optimization_ICLR2027.pdf"
   - date: 2026-09-29
     title: "Paper **Geometry-Aware Optimal Transport: Fast Intrinsic Dimension and Wasserstein Distance Estimation** accepted at **NeurIPS 2026**."
-    url: "/research/"
+    url: "/research/Geometry_Aware_OT.pdf"
   - date: 2026-05-15
     title: "New preprint **Increasing Missingness to Reduce Bias: Richardson-SGD with Missing Data** available."
     url: "https://ferdinand-genans.github.io/research/RichardsonMissingVals_Preprint.pdf"
